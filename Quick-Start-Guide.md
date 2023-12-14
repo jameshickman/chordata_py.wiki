@@ -31,9 +31,13 @@ Configuration values must be defined in OS environment variables before the serv
 ### Required configuration values:
 
 CHOR_session_path = /writable/directory
+
 CHOR_database_host = postgres_hostname
+
 CHOR_database_port = 4532 (or custom Postgres port)
+
 CHOR_database_user = DB user name
+
 CHOR_database_password = DB password
 
 A database named the same as the tenant must exist, and the database user needs permission to create schemas, tables, and indexes.
