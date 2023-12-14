@@ -169,4 +169,4 @@ Tests if the schema exists in the current database. Returns a Boolean.
 Create a schema.
 
 `get_orm_type()`
-Returns the name od the ORM library in use, by default Chordata uses “SQLAlchemy”
+Returns the name of the ORM library in use, by default Chordata uses “SQLAlchemy”
