@@ -80,47 +80,47 @@ The first parameter passed a handler function is an instance of the ServerEnviro
 
 Methods of chordata.server_env:ServerEnvironment:
 
-*get_environment()*
+`*get_environment()*`
 Return all WSGI and OS environment values in a dict. Very low-level and rarely accessed directly.
 
-*get_configuration()*
+`*get_configuration()*`
 Return the dict of configuration variables parsed from the environment variables. There is additional processing, so this is the better means of getting to essential configuration parameters.
 
-*get_cookies()*
+`*get_cookies()*`
 Return the dict of cookie values passed in from the web browser.
 
-*get_url()*
+`*get_url()*`
 Returns a string with the original request URL value.
 
-*get_database()*
+`*get_database()*`
 Returns the instance of the BaseDatabase object connected to the current database.
 
-*get_tenant()*
+`*get_tenant()*`
 Returns the current tenant name string.
 
-*get_working_directory()*
+`*get_working_directory()*`
 Returns the root directory the server is running in as a string.
 
-*get_injection_manager()*
+`*get_injection_manager()*`
 Returns the instance of PackageManager. This can be used to request Classes, and if a custom override is defined, the override version is returned.
 
-*get_variables()*
+`*get_variables()*`
 Returns a dict of values embedded in the route.
 
-*get_query()*
+`*get_query()*`
 Returns a dict of values from the URL query string.
 
-*get_event_manager()*
+`*get_event_manager()*`
 Returns the instance of EventManager that can be used to send messages to other Apps using the pub-sub mechanism.
 
-*get_data_type()*
+`*get_data_type()*`
 If the request was an HTTP POST it can be either Form data or a JSON payload. If a form post this returns “POST” and if JSON returns “JSON”, otherwise False.
 
-*get_data()*
+`*get_data()*`
 Return a dict that is either the data passed as JSON or a dict of fields from the POST data.
 
-*get_verb()*
-Returns the name of the HTTP verb. The keys of the dict are from the ‘name’ property of the form field and have a value of a dict with the properties of ‘upload’ that is False for all non-file fields and ‘value’ that is either a string or a list of strings.\
+`*get_verb()*`
+Returns the name of the HTTP verb. The keys of the dict are from the ‘name’ property of the form field and have a value of a dict with the properties of ‘upload’ that is False for all non-file fields and ‘value’ that is either a string or a list of strings.
 
 *If the data was a Form POST:*
 
@@ -150,17 +150,17 @@ get_database() returns the instance of Database connected to the current tenant 
 
 Database methods:
 
-*get_engine()*
+`*get_engine()*`
 Returns the engine instance, typically the database driver object.
 
-*get_connection()*
+`*get_connection()*`
 Returns the connection instance to perform query operations with.
 
-*schema_exists(<schema_name>)*
+`*schema_exists(<schema_name>)*`
 Tests if the schema exists in the current database. Returns a Boolean.
 
-*create_schema(<schema_name>)*
+`*create_schema(<schema_name>)*`
 Create a schema.
 
-*get_orm_type()*
+`*get_orm_type()*`
 Returns the ORM library in use, by default Chordata uses “SQLAlchemy”
