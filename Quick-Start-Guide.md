@@ -124,9 +124,11 @@ If the request was an HTTP POST it can be either Form data or a JSON payload. If
 Return a dict that is either the data passed as JSON or a dict of fields from the POST data.
 
 `get_verb()`
-Returns the name of the HTTP verb. The keys of the dict are from the ‘name’ property of the form field and have a value of a dict with the properties of ‘upload’ that is False for all non-file fields and ‘value’ that is either a string or a list of strings.
+Returns the name of the HTTP verb. 
 
 *If the data was a Form POST:*
+
+The keys of the dict are from the ‘name’ property of the form field and have a value of a dict with the properties of ‘upload’ that is False for all non-file fields and ‘value’ that is either a string or a list of strings.
 
 In the case of a file field, the ‘upload’ value will be True. The ‘name’ field is the original file name, and the ‘content’ is an open file handler from which the content of the file can be read from.
 
