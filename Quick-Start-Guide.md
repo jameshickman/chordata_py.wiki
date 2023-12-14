@@ -68,7 +68,7 @@ $ chordata_tool create hello_world
 
 After running this command in your project’s root directory, a hello_world package will be created under apps.
 
-Assuming you have followed the previous directions, after restarting the server executable, the hello world output will be available at `http://demo.host.dev/:5000/hello_world/index`
+Assuming you have followed the previous directions, after restarting the server executable, the hello world output will be available at `http://demo.host.dev:5000/hello_world/index`
 
 ## Routes and Access Control
 
