@@ -11,3 +11,5 @@ Chordata is a framework for modular web applications written in Python. Unlike m
 * Support for Jinja, Velocity, and abstract element trees to return HTML and other formats.
 * Fast serving of static files.
 * Pub-sub infrastructure so Apps can coordinate without special configuration at App installation.
+* Dependency Injection to modify core services without modifying the core system.
+* Abstractions for Controllers and Models for easily testing and validating business logic.
