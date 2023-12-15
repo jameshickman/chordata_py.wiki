@@ -70,15 +70,15 @@ After running this command in your project’s root directory, a hello_world pac
 
 Assuming you have followed the previous directions, after restarting the server executable, the hello world output will be available at `http://demo.host.dev:5000/hello_world/index`
 
-## Routes and Access Control
+### Routes and Access Control
 
 Every App must have a routes.json file. This file defines the routes and what package and function to call. The route string can contain place-holders marked as {var_name}. For each route key, there is an object that must have the “package” and “function” keys. The package is typically a Python file in the App’s root directory. Optionally, a “permissions” property can define access permissions. The permission key is to an object with properties for each HTTP method, and each is a list of roles the user must belong to for access. An empty list means no access control. Finally, there is a “default” key for any HTTP verb that is not defined. Review the routes.json file generated in the skeleton App.
 
-## Handler Functions
+### Handler Functions
 
 The Python files that implement the handlers functions are specified in a route record. Handler functions must accept two parameters: one is an instance of ServerEnvironment, and the second is a dict of session data. The session dict persists between calls in a cookie-tracked session.
 
-## The ServerEnvironment object
+### The ServerEnvironment object
 
 The first parameter passed a handler function is an instance of the ServerEnvironment object. This object provides convenient high-level methods to access the data passed into the application, the general information from the server’s environment and run-time, and utility objects.
 
@@ -132,7 +132,7 @@ The keys of the dict are from the ‘name’ property of the form field and have
 
 In the case of a file field, the ‘upload’ value will be True. The ‘name’ field is the original file name, and the ‘content’ is an open file handler from which the content of the file can be read from.
 
-## Returning data and pages
+### Returning data and pages
 
 Every handler function must return a tuple of two dicts. The first dict is data, the data to be returned or merged into a template, and it can be raw binary data or open file handler too. The second one is a metadata object instructing how to return the data.
 
