@@ -8,6 +8,17 @@ Chordate is installed as any other Python library using PIP.
 $ pip install chordate
 ```
 
+Installing from GIT: Clone the chordata_py repo, place it in the same directory your project's directory is in, and use PIP to install from a local source.
+
+```
+$ mkdir my_project
+$ git clone https://github.com/jameshickman/chordata_py.git
+$ cd my_project
+$ python3 -m venv venv
+$ source venv/bin/activate
+$ pip install ../chordata_py
+```
+
 The package provides two executable commands:
 
 `chordate_tool` is a command line tool to create a Chordata project directory structure and generate App skeletons.
