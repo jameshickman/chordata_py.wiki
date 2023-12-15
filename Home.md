@@ -9,7 +9,7 @@ If you are new, start with [the quick start guide](Quick-Start-Guide).
 * All configuration is set in environment variables, never in configuration files.
 * Flexible route definition.
 * Comprehensive role-based access control for each route by HTTP verb.
-* Automatic generation of the database schema when an App is installed.
+* Automatic generation of the database schema and tables when an App is installed.
 * Support for Jinja, Velocity, and abstract element trees to return HTML and other formats.
 * Fast serving of static files.
 * Pub-sub infrastructure so Apps can coordinate without special configuration at App installation.
