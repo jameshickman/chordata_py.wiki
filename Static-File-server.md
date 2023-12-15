@@ -1,0 +1,1 @@
+TODO: Describe serving static files from global, tenant-specific, and app-local directories
