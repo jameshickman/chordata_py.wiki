@@ -52,10 +52,10 @@ $ chordata_tool init
 
 This command creates the package for the apps to install and the static/_global directory for serving static files available to all tenant instances. Inside static/, other directories are the same as the tenant name and provide static files specific to a tenant.
 
-Once the above requirements are satisfied, the server can be stared directly passing the port number to be serving on. For example:
+Once the above requirements are satisfied, the server can be started from the command line. Optionally, the port number can be passed. Otherwise, the server starts on port 5000. For example:
 
 ```
-$ chordata_server 5000
+$ chordata_server
 ```
 
 ## Creating and Anatomy of an App
