@@ -32,7 +32,7 @@ Configuration values must be defined in OS environment variables before the serv
 
 CHOR_session_path = /writable/directory
 
-CHOR_session_timeout = <session timeout in seconds>
+CHOR_session_timeout = session timeout in seconds
 
 CHOR_database_host = postgres_hostname
 
