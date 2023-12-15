@@ -5,7 +5,7 @@ This page is a guide to get you up and running, developing against the Cordata f
 Chordata is installed as any other Python library using PIP.
 
 ```
-$ pip install chordata_web
+$ pip install chordata
 ```
 
 The package provides two executable commands:
