@@ -1,4 +1,4 @@
-This page is a guide to get you up and running, developing against the Cordata framework once you have the basics covered.
+This page is a guide to get you up and running, developing against the Cordate framework once you have the basics covered.
 
 ## Installing Chordate
 
