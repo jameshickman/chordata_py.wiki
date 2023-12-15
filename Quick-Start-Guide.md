@@ -10,13 +10,13 @@ $ pip install chordate
 
 The package provides two executable commands:
 
-`chordata_tool` is a command line tool to create a Chordata project directory structure and generate App skeletons.
+`chordate_tool` is a command line tool to create a Chordata project directory structure and generate App skeletons.
 
-`chordata_server` – Server executable. Must be invoked from the command line OR via a uWSGI ini file within the the project root directory.
+`chordate_server` – Server executable. Must be invoked from the command line OR via a uWSGI ini file within the the project root directory.
 
 ## Minimal Configuration
 
-Chordata requires a configuration that can work with multi-tenancy. The database is the tenant's name. The default resolver uses the sub-domain of the request hostname. For a minimal development configuration, create a record in /etc/hosts resolving to localhost via a custom hostname with a subdomain.
+Chordate requires a configuration that can work with multi-tenancy. The database is the tenant's name. The default resolver uses the sub-domain of the request hostname. For a minimal development configuration, create a record in /etc/hosts resolving to localhost via a custom hostname with a subdomain.
 
 
 For example:
@@ -32,6 +32,8 @@ Configuration values must be defined in OS environment variables before the serv
 
 CHOR_session_path = /writable/directory
 
+CHOR_session_timeout = <session timeout in seconds>
+
 CHOR_database_host = postgres_hostname
 
 CHOR_database_port = 4532 (or custom Postgres port)
@@ -44,10 +46,10 @@ A database named the same as the tenant must exist, and the database user needs 
 
 ### Setting up a Project
 
-To initialize a project built with Chordata create a new directory for it and run the initialization command line:
+To initialize a project built with Chordate, create a new directory for it and run the initialization command line:
 
 ```
-$ chordata_tool init
+$ chordate_tool init
 ```
 
 This command creates the package for the apps to install and the static/_global directory for serving static files available to all tenant instances. Inside static/, other directories are the same as the tenant name and provide static files specific to a tenant.
@@ -55,15 +57,15 @@ This command creates the package for the apps to install and the static/_global 
 Once the above requirements are satisfied, the server can be started from the command line. Optionally, the port number can be passed. Otherwise, the server starts on port 5000. For example:
 
 ```
-$ chordata_server
+$ chordate_server
 ```
 
 ## Creating and Anatomy of an App
 
-The chordata_tool also allows the creating of a minimal new app using the create operation. For example:
+The chordate_tool also allows the creating of a minimal new app using the create operation. For example:
 
 ```
-$ chordata_tool create hello_world
+$ chordate_tool create hello_world
 ```
 
 After running this command in your project’s root directory, a hello_world package will be created under apps.
@@ -82,7 +84,7 @@ The Python files that implement the handlers functions are specified in a route 
 
 The first parameter passed a handler function is an instance of the ServerEnvironment object. This object provides convenient high-level methods to access the data passed into the application, the general information from the server’s environment and run-time, and utility objects.
 
-Methods of chordata.server_env:ServerEnvironment:
+Methods of chordate.server_env:ServerEnvironment:
 
 `get_environment()`
 Return all WSGI and OS environment values in a dict. Very low-level and rarely accessed directly.
@@ -142,7 +144,7 @@ Every handler function must return a tuple of two dicts. The first dict is data,
 * `{'template': '<template_file>', 'type': '<mime>'}` – Merge the data into a template and set the mime type.
 * `{'raw': True}` – The returned data is raw binary data or an open file handle.
 * `{'redirect': '<url>'}` – HTTP redirect to another URL.
-* `{'etree': <TagBuilder>, 'type': '<mime>'}` – Advanced technique to build abstract XML/HTML using nested instances of chordata.tagbuilder:TagBuilder.
+* `{'etree': <TagBuilder>, 'type': '<mime>'}` – Advanced technique to build abstract XML/HTML using nested instances of chordate.tagbuilder:TagBuilder.
 
 All modes of the meta dict can optionally have a “headers” property containing a list of tuples of keys and values sent back to the browser.
 
@@ -169,4 +171,4 @@ Tests if the schema exists in the current database. Returns a Boolean.
 Create a schema.
 
 `get_orm_type()`
-Returns the name of the ORM library in use, by default Chordata uses “SQLAlchemy”
+Returns the name of the ORM library in use, by default Chordate uses “SQLAlchemy”
