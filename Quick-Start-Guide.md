@@ -146,7 +146,7 @@ Every handler function must return a tuple of two dicts. The first dict is data,
 
 All modes of the meta dict can optionally have a “headers” property containing a list of tuples of keys and values sent back to the browser.
 
-Two template syntaxes are supported. If the file has the extension '.html', it is processed as a Jinja2 template, and files with a ‘.vtpl’ are processed as Velocity templates.
+Two template syntaxes are supported. If the file has the extension '.html', it is processed as a Jinja2 template, and files with a ‘.vtpl’ are processed as Velocity templates. TagBuilder is an abstract class for defining XML/HTML tag structures that compile to a cached Velocity template.
 
 Templates are in the App’s templates directory.
 
