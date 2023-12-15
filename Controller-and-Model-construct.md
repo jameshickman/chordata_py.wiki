@@ -1,0 +1,1 @@
+TODO: Describe business logic encapsulation and testing support
