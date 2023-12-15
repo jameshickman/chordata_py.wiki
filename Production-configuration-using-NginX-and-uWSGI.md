@@ -1,0 +1,1 @@
+TODO: Directions and tutorial to deploy a Chordata project to a Linux server using NginX and uWSGI
