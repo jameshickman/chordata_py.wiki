@@ -1,11 +1,11 @@
 This page is a guide to get you up and running, developing against the Cordata framework once you have the basics covered.
 
-## Installing Chordata
+## Installing Chordate
 
-Chordata is installed as any other Python library using PIP.
+Chordate is installed as any other Python library using PIP.
 
 ```
-$ pip install chordata
+$ pip install chordate
 ```
 
 The package provides two executable commands:
