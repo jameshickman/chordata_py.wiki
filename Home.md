@@ -12,6 +12,7 @@ If you are new, start with [the quick start guide](Quick-Start-Guide).
 * Automatic generation of the database schema and tables when an App is installed.
 * Support for Jinja, Velocity, and abstract element trees to return HTML and other formats.
 * Fast serving of static files.
+* Scheduled task runner.
 * Pub-sub infrastructure so Apps can coordinate without special configuration at App installation.
 * Dependency Injection to modify core services without modifying the core system.
 * Abstractions for Controllers and Models for easily testing and validating business logic.
