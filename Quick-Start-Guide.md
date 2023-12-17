@@ -21,7 +21,7 @@ $ pip install ../chordata_py
 
 The package provides three executable commands:
 
-`chordate_tool` is a command line tool to create a Chordata project directory structure and generate App skeletons.
+`chordate_tool` is a command line tool to create a Chordate project directory structure and generate App skeletons.
 
 `chordate_server` – Server executable. Must be invoked from the command line OR via a uWSGI ini file within the the project root directory.
 
