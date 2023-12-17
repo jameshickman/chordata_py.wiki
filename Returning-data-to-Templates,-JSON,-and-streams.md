@@ -2,7 +2,7 @@ Route handlers must return data and a metadata object to instruct the server on 
 
 ## Returning data with a template
 
-The data object must be a dictionary of nested dictionaries and lists, but the ultimate data values must be a scaler; a string or number type. The metadata must have a 'template' and 'type' field. The value for 'template' needs to be the name of a template in the app's templates/ directory. If the template file's extension is '.html' it will be processed as Jinja2, and '.vtpl' as Velocity templates.
+The data object must be a dictionary of nested dictionaries and lists, but the ultimate data values must be a scaler; a string or number type. The metadata must have a 'template' and 'type' field. The value for 'template' needs to be the name of a template in the app's templates/ directory. If the template file's extension is '.html' it will be processed as Jinja2, and '.vtpl' as Velocity templates. The 'type' field needs to be a valid MIME type, typically 'text/html'.
 
 ## Return JSON data for an API end-point
 
