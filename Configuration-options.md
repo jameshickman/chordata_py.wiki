@@ -14,7 +14,7 @@ All environment variables with Chordate configuration must be named starting wit
 
 `CHOR_default_route` Define a route to forward to if no route from an incoming HTTP request.
 
-`CHOR_login` If a request comes in for a permission-secured route and is not a JSON request, redirect the user to this route with the original request passed on a query variable.
+`CHOR_login` If a request comes in for a permission-secured route and is not a JSON request that is access denied, redirect the user to this route with the original request passed on a query variable.
 
 `CHOR_forward_to_var' For the above, define the variable name used to pass the original URL to the log-in route.
 
