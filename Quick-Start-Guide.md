@@ -19,11 +19,13 @@ $ source venv/bin/activate
 $ pip install ../chordata_py
 ```
 
-The package provides two executable commands:
+The package provides three executable commands:
 
 `chordate_tool` is a command line tool to create a Chordata project directory structure and generate App skeletons.
 
 `chordate_server` – Server executable. Must be invoked from the command line OR via a uWSGI ini file within the the project root directory.
+
+`chordate_interval` - Scheduled task runner. Appropriate environment variables must be set before running.
 
 ## Minimal Configuration
 
