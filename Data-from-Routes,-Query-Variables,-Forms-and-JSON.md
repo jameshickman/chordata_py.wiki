@@ -12,7 +12,7 @@ The ServerEnvironment object provides convenient methods to access request data.
 
 ### POSTed data
 
-`get_data_type()` and `get_data()` If the request is an HTTP POST, this will return either 'POST' or 'JSON'.
+`get_data_type()` and `get_data()` If the request is an HTTP POST, `get_data_type()` will return either 'POST' or 'JSON'.
 
 If the POST is sent with the MIME type of 'application/json' or 'text/json' the POST body is decoded as JSON and available by calling `get_data()` as a dict or list depending on the structure of the JSON payload.
 
