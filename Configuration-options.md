@@ -8,7 +8,7 @@ All environment variables with Chordate configuration must be named starting wit
 
 `CHOR_session_path` - Writable directory to store sessions for the default session implementation.
 
-`CHOR_database_host`, `CHOR_database_port`, `CHOR_database_host`, `CHOR_database_password` - All required to connect to the database. The specific name of the database connected to is defined by the tenant name from the request.
+`CHOR_database_host`, `CHOR_database_port`, `CHOR_database_user`, `CHOR_database_password` - All required to connect to the database. The specific name of the database connected to is defined by the tenant name from the request.
 
 ### Optional core configuration fields
 
