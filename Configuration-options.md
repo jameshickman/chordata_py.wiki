@@ -38,4 +38,6 @@ All environment variables with Chordate configuration must be named starting wit
 
 ## Custom variable fields
 
-`CHOR_custom_keys` Provides a list of variable names that are also loaded from the environment variables. This is set to a string of names WITHOUT the 'CHOR_' name prefix, separated by the ':' character. Example: "CHOR_custom_keys=ldap_server_url:ldap_domain:ldap_tld:ldap_bind_user:ldap_bind_password" to pass the values needed to use the LDAP utility module.
+`CHOR_custom_keys` Provides a list of variable names that are also loaded from the environment variables. This is set to a string of names WITHOUT the 'CHOR_' name prefix, separated by the ':' character.
+
+Example: "CHOR_custom_keys=ldap_server_url:ldap_domain:ldap_tld:ldap_bind_user:ldap_bind_password" to pass the values needed to use the LDAP utility module.
