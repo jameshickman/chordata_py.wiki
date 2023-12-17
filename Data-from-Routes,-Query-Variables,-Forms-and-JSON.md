@@ -17,3 +17,7 @@ The ServerEnvironment object provides convenient methods to access request data.
 If the POST is sent with the MIME type of 'application/json' or 'text/json' the POST body is decoded as JSON and available by calling `get_data()` as a dict or list depending on the structure of the JSON payload.
 
 If the data type is 'POST', the data returned by `get_data()` is Form data repacked into a convenient Python dictionary where each key is the NAME property of the Form element. For any field, that is not a file upload, the property 'upload' will be False, and the 'value' property will be either a string value or a list of strings. If the field is a File upload, the 'upload' field is True, the 'name' field is the original file name, and 'content' is an open file handler to the byte stream to read() from.
+
+# Tutorial
+
+TODO: Detailed step-by-step tutorial
