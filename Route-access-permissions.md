@@ -14,4 +14,4 @@ Routes are defined in the App's `routes.json` file. The 'permissions' property i
 }
 ```
 
-Where a permission list is empty, there are no permission restrictions. The value of permissions can be a list; in that case, it applies to all requests. When a dictionary of HTTP verb names, each verb has distinct permissions. The default value is a fallback for any verbs not otherwise defined. The permission list is a list of roles a user belongs to, and the user must be a member of all roles in the list to be granted access.
+Where a permission list is empty, there are no access restrictions. The value of permissions can be a list; in that case, it applies to all requests. When a dictionary of HTTP verb names, each verb has distinct permissions. The default value is a fallback for any verbs not otherwise defined. The permission list is a list of roles a user belongs to, and the user must be a member of all roles in the list to be granted access.
