@@ -6,7 +6,7 @@ The data object must be a dictionary of nested dictionaries and lists, but the u
 
 ## Return JSON data for an API end-point
 
-Routes acting as REST API end-points return data encoded as JSON. JSON data is returned by setting the metadata field 'serviceOf' to 'json'. The same rules apply that the dictionaries and lists returned as data must only contain scaler types, strings, and numeric types.
+Routes acting as REST API end-points return data encoded as JSON. JSON data is returned by setting the metadata field 'serviceOf' to 'json'. The same rules apply that the dictionaries and lists returned as data must only contain scaler types; strings, and numeric types.
 
 ## Return raw binary data
 
