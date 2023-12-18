@@ -1,4 +1,4 @@
-Any Chordate App that uses the database (virtually all of them) should have an automatic database setup script. The database will be in `db_setup.py`. The setup script must contain two functions.
+Any Chordate App that uses the database (virtually all of them) should have an automatic database setup script. The setup procedure will be in `db_setup.py`. The setup script must contain two functions.
 
 `schema()` must return the name of the schema. The server uses this to check if the schema exists when the App is invoked.
 
