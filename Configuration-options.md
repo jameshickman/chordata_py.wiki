@@ -24,7 +24,7 @@ All environment variables with Chordate configuration must be named starting wit
 
 `CHOR_tenant_database` A SQLite3 database file with a table called 'tenants' with an ID column and column named 'tenant'.  This is an index of your defined Tenant databases. Needed for scheduled tasks and option for requests to use an ID number to reference the Tenant. Not required if configured for LDAP mode.
 
-`CHOR_language_db` An SQLite3 database with a tabled named 'translation'. This table requires one text type column named 'en_us', and a text type column the language code of any language you will be providing translations for.
+`CHOR_language_db` An SQLite3 database with a table named 'translation'. This table requires one text type column named 'en_us', and a text type column for the language code of any language you will be providing translations for.
 
 `CHOR_email_host`, `CHOR_email_port`, `CHOR_email_user`, `CHOR_email_password`, `CHOR_email_secured` The definition for an outgoing SMTP email server to send messages through. 'email_secured' needs to be 'True' when the SMTP server requires authentication to access.
 
