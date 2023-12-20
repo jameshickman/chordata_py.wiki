@@ -10,7 +10,7 @@ The function defined to handle a message is passed an instance of chordate.event
 
 The EventParams object provides methods to get essential values and utilities:
 
-`get_database()` Get the current database connection.
+`get_database()` Get the current database object.
 
 `get_payload()` Get the message payload, it can be any data type.
 
