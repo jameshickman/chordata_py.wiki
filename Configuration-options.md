@@ -16,9 +16,9 @@ All environment variables with Chordate configuration must be named starting wit
 
 `CHOR_login` If a request comes in for a permission-secured route that is not a JSON request, and is access denied, redirect the user to this route with the original request passed on a query variable.
 
-`CHOR_forward_to_var' For the above, define the variable name used to pass the original URL to the log-in route.
+`CHOR_forward_to_var` For the above, define the variable name used to pass the original URL to the log-in route.
 
-`CHOR_user_landing' Specify the default Route to direct the user to on a successful log-in. Typically a user dashboard/profile page.
+`CHOR_user_landing` Specify the default Route to direct the user to on a successful log-in. Typically a user dashboard/profile page.
 
 `CHOR_compile_cache` If using the TagBuilder to construct HTML output, a writable cache directory needs to be defined.
 
