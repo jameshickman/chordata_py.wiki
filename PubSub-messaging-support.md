@@ -1,8 +1,8 @@
-Chrodate Apps can access a simple PubSub mechanism to publish events and define handlers for subscribed events. This is often called the Observer pattern.
+ChordataWeb Apps can access a simple PubSub mechanism to publish events and define handlers for subscribed events. This is often called the Observer pattern.
 
 # Recieving messages
 
-Apps can contain an optional `observers.json` file that defines messages to subscribe to. This is structured similarly to the `routes.json` file, except that the keys are the message being subscribed to rather than a route. The 'package' and 'function' properties define the handler for the subscription. The handler can return data of any type, and it will be provided back to the sender.
+Apps can contain an optional `observers.json` file that defines messages to subscribe to. This is structured similarly to the `routes.json` file, except that the keys are the message being subscribed to rather than a route. The 'package' and 'function' properties define the handler for the subscription. The handler can return data of any type, which will be returned to the sender.
 
 ## Message handlers
 
