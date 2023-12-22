@@ -1,3 +1,3 @@
-Chordata provides an efficient static file server. There is no access control, and the server is for common assets such as JavaScript, CSS, and images. The source of static files is multiple directories. Each App has its own `static/` directory accessed as `/app_name/file.name`.
+ChordataWeb provides an efficient static file server. There is no access control, and the server is for common assets such as JavaScript, CSS, and images. The source of static files is multiple directories. Each App has its own `static/` directory accessed as `/app_name/file.name`.
 
 Project-wide static files are served from the `static/` directory in the Project. Under static, there can be a directory with the same name as a tenant; this is the first place the server checks for the file. If there is no tenant directory or the file does not exist, the server checks `/static/_global/`. This allows tenant-scoped files to override global-scope.
