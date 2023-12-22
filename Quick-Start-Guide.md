@@ -1,11 +1,11 @@
-This page is a guide to get you up and running, developing against the Cordate framework once you have the basics covered.
+This page is a guide to get you up and running, developing against the ChordataWeb framework once you have the basics covered.
 
-## Installing Chordate
+## Installing ChordataWeb
 
 Chordate is installed as any other Python library using PIP.
 
 ```
-$ pip install chordate
+$ pip install chordataweb
 ```
 
 Installing from GIT: Clone the chordata_py repo, place it in the same directory your project's directory is in, and use PIP to install from a local source.
@@ -21,7 +21,7 @@ $ pip install ../chordata_py
 
 The package provides three executable commands:
 
-`chordate_tool` is a command line tool to create a Chordate project directory structure and generate App skeletons.
+`chordate_tool` is a command line tool to create a ChordataWeb project directory structure and generate App skeletons.
 
 `chordate_server` – Server executable. Must be invoked from the command line OR via a uWSGI ini file within the the project root directory.
 
@@ -29,7 +29,7 @@ The package provides three executable commands:
 
 ## Minimal Configuration
 
-Chordate requires a configuration that can work with multi-tenancy. The database is the tenant's name. The default resolver uses the sub-domain of the request hostname. For a minimal development configuration, create a record in /etc/hosts resolving to localhost via a custom hostname with a subdomain.
+ChordataWeb requires a configuration that can work with multi-tenancy. The database is the tenant's name. The default resolver uses the sub-domain of the request hostname. For a minimal development configuration, create a record in /etc/hosts resolving to localhost via a custom hostname with a subdomain.
 
 
 For example:
