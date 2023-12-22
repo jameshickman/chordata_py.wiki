@@ -14,7 +14,7 @@ Raw data can be returned as either a string of bytes or an open file handler. To
 
 ## Return abstract TagBuilder set
 
-An advanced technique is building the page in the abstract by nesting instances of chordate.tagbuilder:TagBuilder. When using TagBuilder set the 'etree' property of the metadata to the instance of TagBuilder. The tag tree will be compiled down to a Velocity template, so variable callouts in the Velocity style can be used, '$var_name'. The configuration variable 'CHOR_compile_cache' must point to a writable directory for the cached template.
+An advanced technique is building the page in the abstract by nesting instances of chordataweb.tagbuilder:TagBuilder. When using TagBuilder set the 'etree' property of the metadata to the instance of TagBuilder. The tag tree will be compiled down to a Velocity template, so variable callouts in the Velocity style can be used, '$var_name'. The configuration variable 'CHOR_compile_cache' must point to a writable directory for the cached template.
 
 ## Returning custom headers
 
