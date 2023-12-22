@@ -1,6 +1,6 @@
-The Chordate server is configured exclusively via OS environment variables. This eliminates the potential for sensitive credentials to access databases, APIs, and services from ending up in project files that may accidentally end up in the code repository.
+The ChordataWeb server is configured exclusively via OS environment variables. This eliminates the potential for sensitive credentials to access databases, APIs, and services from ending up in project files that may accidentally end up in the code repository.
 
-All environment variables with Chordate configuration must be named starting with 'CHOR_'
+All environment variables with ChordataWeb configuration must be named starting with 'CHOR_'
 
 ## Core configuration values
 
