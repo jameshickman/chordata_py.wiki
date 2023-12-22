@@ -1,4 +1,4 @@
-Data from the outside world is sent to a Chordate route in several ways. The functions that handle routes are passed two parameters. The first is an instance of chordate.server_env:ServerEnvironment. The second is a dictionary of session data, and this session persists between requests.
+Data from the outside world is sent to a ChordataWeb route in several ways. The functions that handle routes are passed two parameters. The first is an instance of chordate.server_env:ServerEnvironment. The second is a dictionary of session data, and this session persists between requests.
 
 ## Getting data from ServerEnvironment
 
