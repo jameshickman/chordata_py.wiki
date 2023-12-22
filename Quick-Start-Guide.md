@@ -97,7 +97,7 @@ The Python files that implement the handlers functions are specified in a route 
 
 The first parameter passed a handler function is an instance of the ServerEnvironment object. This object provides convenient high-level methods to access the data passed into the application, the general information from the server’s environment and run-time, and utility objects.
 
-Methods of chordate.server_env:ServerEnvironment:
+Methods of chordataweb.server_env:ServerEnvironment:
 
 `get_environment()`
 Return all WSGI and OS environment values in a dict. Very low-level and rarely accessed directly.
