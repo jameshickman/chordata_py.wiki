@@ -6,7 +6,7 @@ Apps can contain an optional `observers.json` file that defines messages to subs
 
 ## Message handlers
 
-The function defined to handle a message is passed an instance of chordate.events:EventParams
+The function defined to handle a message is passed an instance of chordataweb.events:EventParams
 
 The EventParams object provides methods to get essential values and utilities:
 
