@@ -19,3 +19,5 @@ The email utility function is implemented in `chordataweb.email.send_email()`. P
 * message_text: str - Raw text version of the email message.
 * message_html: str - Optional HTML version of the message.
 * attachments: list = [str, ...] - List of file names to attach.
+
+On success returns True.
