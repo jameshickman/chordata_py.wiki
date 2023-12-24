@@ -20,11 +20,11 @@ The ChordataWeb command-line utility `chordate_tool` provides the ability to con
 
 Example of converting an entire XHTML file:
 
-`$chordate_tool html2code input.html`
+`$ chordate_tool html2code input.html`
 
 Extracting a specific subset of the page, extract just the navigation tag:
 
-`$chordate_tool html2code input.html body/nav`
+`$ chordate_tool html2code input.html body/nav`
 
 ## Conversion automation
 
