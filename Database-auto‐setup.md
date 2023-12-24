@@ -2,4 +2,4 @@ Any ChordataWeb App that uses the database (virtually all of them) should have a
 
 `schema()` must return the name of the schema. The server uses this to check if the schema exists when the App is invoked.
 
-`setup(BaseDatabase)` If the schema does not exist in the database, this function is called, and it is passed to the current database connection. It should use the Database.create_schema() method to create the schema and then perform operations to create and initialize the tables the App needs.
+`setup(BaseDatabase)` If the schema does not exist in the database, this function is called, and it is passed the current database connection. It should use the Database.create_schema() method to create the schema and then perform operations to create and initialize the tables the App needs.
