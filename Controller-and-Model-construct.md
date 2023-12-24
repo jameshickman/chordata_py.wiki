@@ -2,7 +2,7 @@ ChordataWeb provides a facility to cleanly abstract Models and Controllers. This
 
 ## Model abstraction
 
-Models are implemented by extending `chordataweb.interfaces.model:BaseModel`. This base class provides a constructor that accepts an instance of the Database, derived from BaseDatabase, and the configuration dictionary. Both are optional, and in some cases, the database or configuration would be unused. Also, within the Controllers, there are circumstances where a non-functional inert instance of a Model is valid.
+Models are implemented by extending `chordataweb.interfaces.model:BaseModel`. This base class provides a constructor that accepts an instance of the `Database`, derived from `BaseDatabase`, and the configuration dictionary. Both are optional, and in some cases, the database or configuration would be unused. Also, within the Controllers, there are circumstances where a non-functional inert instance of a Model is valid.
 
 The constructor sets standard properties on the instance. `self.database` is the database object, a database controller derived from BaseDatabase. `self.connection` is an active connection to the current database, ready to perform queries against. `self.configuration` is the dictionary of configuration values.
 
