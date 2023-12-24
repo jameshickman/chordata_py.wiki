@@ -2,7 +2,7 @@ ChordataWeb implements support to override the default implementation of classes
 
 ## Injection file format
 
-The JSON file uses a straightforward format, just an object that maps an old package string with a new one. For example, to change the default implementation for extracting the current tenant:
+The JSON file uses a straightforward format, just an object that maps an old package string to a new one. For example, to change the default implementation for extracting the current tenant:
 
 ```
 {
