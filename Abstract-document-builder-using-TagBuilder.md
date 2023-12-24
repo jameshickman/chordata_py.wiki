@@ -2,9 +2,9 @@ ChordataWeb features an advanced abstract builder for HTML interface constructio
 
 ## chrdataweb.tagbuilder:TagBuilder
 
-This class abstracts building a node in the HTML DOM. By default the constructor creates a new DIV, otherwise pass the name of the tag to build. The following methods provide facilities for properties, setting the text, adding child nodes, etc. Can be called multiple times and dictionaries are merged.
+This class abstracts building a node in the HTML DOM. By default the constructor creates a new DIV, otherwise pass the name of the tag to build. The following methods provide facilities for properties, setting the text, adding child nodes, etc. 
 
-`add_attributes(dict)` Set attributes on the node by passing a dictionary to build the properties from.
+`add_attributes(dict)` Set attributes on the node by passing a dictionary to build the properties from. Can be called multiple times and dictionaries are merged.
 
 `add_data(dict)` Almost the same as above, but prepends the property name with 'data-' to conform with correct HTML conventions for custom properties.
 
