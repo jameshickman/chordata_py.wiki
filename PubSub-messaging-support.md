@@ -8,7 +8,7 @@ Apps can contain an optional `observers.json` file that defines messages to subs
 
 The function defined to handle a message is passed an instance of chordataweb.events:EventParams
 
-The EventParams object provides methods to get essential values and utilities:
+The `EventParams` object provides methods to get essential values and utilities:
 
 `get_database()` Get the current database object.
 
