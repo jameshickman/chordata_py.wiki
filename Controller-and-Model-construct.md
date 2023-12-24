@@ -10,9 +10,9 @@ An implementation of a model would extend BaseModel with any methods as needed. 
 
 ## Controller abstraction and isolation
 
-Controllers extend chordataweb.interfaces.controller:BaseController. The constructor accepts a dictionary for the persistent data store, the dictionary of global configuration data, and a list of instance objects of classes extending BaseModel. There can only be one instance of a specific Model class in the list.
+Controllers extend `chordataweb.interfaces.controller:BaseController`. The constructor accepts a dictionary for the persistent data store, the dictionary of global configuration data, and a list of instance objects of classes extending BaseModel. There can only be one instance of a specific Model class in the list.
 
-The properties of the Controller are `self.session` for the session and `self.configuration for the configuration. The list of Model instances is assigned to a property of `this`, which is the class name in all lowercase. It does make sense to create instances of the models in the controller class initialized without parameters; these inert instances will be replaced by functional ones by the constructor. If they are defined in the Controller, the IDE will know about the properties for auto-complete features.
+The properties of the Controller are `self.session` for the session and `self.configuration` for the configuration. The list of Model instances is assigned to a property of `this`, which is the class name in all lowercase. It does make sense to create instances of the models in the controller class initialized without parameters; these inert instances will be replaced by functional ones by the constructor. If they are defined in the Controller, the IDE will know about the properties for auto-complete features.
 
 ### Application logic implementation methods
 
