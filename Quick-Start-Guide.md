@@ -59,7 +59,7 @@ A database named the same as the tenant must exist, and the database user needs 
 
 ### Setting up a Project
 
-To initialize a project built with Chordate, create a new directory for it and run the initialization command line:
+To initialize a project built with ChordataWeb, create a new directory for it and run the initialization command line:
 
 ```
 $ chordate_tool init
