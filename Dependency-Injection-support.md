@@ -1,4 +1,4 @@
-ChordataWeb implements support to override the default implementation of classes using the `PackageManager` class. If the special OS environment variable CHOR_INJECTION_MAP points to a JSON file, that can redefine what package a class is loaded from.
+ChordataWeb implements support to override the default implementation of classes using the `PackageManager` object. If the special OS environment variable CHOR_INJECTION_MAP points to a JSON file, that can redefine what package a class is loaded from.
 
 ## Injection file format
 
