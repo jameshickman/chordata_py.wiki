@@ -2,7 +2,7 @@ ChordataWeb provides a simple wrapper function to send email messages with text 
 
 ## Required configuration fields
 
-`email_host`, `email_port' are required to define the SMTP server to send through.
+`email_host`, `email_port` are required to define the SMTP server to send through.
 
 `email_secured` if set to the value of 'True' a user and password are used to authenticate to the server.
 
