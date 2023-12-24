@@ -12,7 +12,7 @@ The JSON file uses a straightforward format, just an object that maps an old pac
 
 ## chordataweb.injector:PackageManager
 
-The `PackageManager` object implements a polymorphic `get` method. When get is called with a single parameter, it returns the Python package. A second parameter returns the Class named in the second parameter.
+The `PackageManager` object implements a polymorphic `get` method. When get is called with a single parameter, it returns the Python package. When a second parameter passes, it is the name of the Class to load, and that Class is returned.
 
 ## Inject-able functionality in the Server
 
