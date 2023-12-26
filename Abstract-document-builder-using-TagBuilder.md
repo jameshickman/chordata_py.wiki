@@ -46,3 +46,11 @@ At the top of your XHTML input file the automation directive is JSON encoded dat
 ```
 
 This will write the resultant code to `login_profile_interface.py`. The keys under 'widgets' are the names of the functions, and the value is the Xpath that selects the DOM element to convert.
+
+## Include tag
+
+TODO: How to use the include tag in source XHTML
+
+# Caching wrapper
+
+TODO: Advanced performance caching add-on
