@@ -12,6 +12,8 @@ The `EventParams` object provides methods to get essential values and utilities:
 
 `get_database()` Get the current database object.
 
+`get_configuration()` Get the global configuration dictionary.
+
 `get_payload()` Get the message payload, it can be any data type.
 
 `get_from()` Returns the App name of the message sender.
