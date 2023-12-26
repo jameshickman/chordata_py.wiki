@@ -20,4 +20,4 @@ The `EventParams` object provides methods to get essential values and utilities:
 
 # Sending messages
 
-In a Rout handler, the Event messaging system can be retrieved by calling ServerEnvironment:get_event_manager(). The `EventManager` has a method `send("name", payload)` to broadcast a message. The first parameter is the name of the event message, and the second is an arbitrary value as the payload; it can be any type. The `send()` method returns a dictionary of values returned from the matching handlers, the names in the dictionary are the names of the Apps that responded.
+In a Rout handler, the Event messaging system can be retrieved by calling ServerEnvironment:get_event_manager(). The `EventManager` has a method `send("name", payload)` to broadcast a message. The first parameter is the name of the event message, and the second is an arbitrary value as the payload; it can be any type. The `send()` method returns a dictionary of values returned from the matching handlers, the keys in the dictionary are the names of the Apps that responded.
