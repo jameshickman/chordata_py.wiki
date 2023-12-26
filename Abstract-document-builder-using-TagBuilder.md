@@ -1,6 +1,6 @@
 ChordataWeb features an advanced abstract builder for HTML interface construction. The advantages of this approach over classic templates include making tag mismatch impossible, interfaces can be easily composed at run time, and integration to the multilingual subsystem.
 
-## chrdataweb.tagbuilder:TagBuilder
+## chordataweb.tagbuilder:TagBuilder
 
 This class abstracts building a node in the HTML DOM. By default the constructor creates a new DIV, otherwise pass the name of the tag to build. The following methods provide facilities for properties, setting the text, adding child nodes, etc. 
 
