@@ -87,7 +87,7 @@ Assuming you have followed the previous directions, after restarting the server 
 
 ### Routes and Access Control
 
-Every App must have a routes.json file. This file defines the routes and what package and function to call. The route string can contain place-holders marked as {var_name}. For each route key, there is an object that must have the “package” and “function” keys. The package is typically a Python file in the App’s root directory. Optionally, a “permissions” property can define access permissions. The permission key is to an object with properties for each HTTP method, and each is a list of roles the user must belong to for access. An empty list means no access control. Finally, there is a “default” key for any HTTP verb that is not defined. Review the routes.json file generated in the skeleton App.
+Every App must have a `routes.json` file. This file defines the routes and what package and function to call. The route string can contain place-holders marked as {var_name}. For each route key, there is an object that must have the “package” and “function” keys. The package is typically a Python file in the App’s root directory. Optionally, a “permissions” property can define access permissions. The permission key is to an object with properties for each HTTP method, and each is a list of roles the user must belong to for access. An empty list means no access control. Finally, there is a “default” key for any HTTP verb that is not defined. Review the routes.json file generated in the skeleton App.
 
 ### Handler Functions
 
