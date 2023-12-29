@@ -6,7 +6,7 @@ The JSON file uses a straightforward format, just an object that maps an old pac
 
 ```
 {
-  "chordataweb.implementations.resolver": "chordate.implementations.uri_resolver"
+  "chordataweb.implementations.resolver": "chordataweb.implementations.uri_resolver"
 }
 ```
 
