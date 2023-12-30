@@ -18,7 +18,7 @@ The `PackageManager` object implements a polymorphic `get` method. When `get` is
 
 There are major core subsystems within the server that can be dynamically injected.
 
-`Database` is by default implemented in `chordataweb.implementations.database`, it is possible to swap out the database for any implementation that extends `BaseDatabase`.
+`Database` is by default implemented in `chordataweb.implementations.database`, it is possible to swap out the database for any implementation that extends `chordataweb.interfaces.BaseDatabase`.
 
 `SessionManager` is default implemented in `chordataweb.implementations.session` and uses a local writable directory to pickle sessions into.
 
