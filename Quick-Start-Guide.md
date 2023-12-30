@@ -2,7 +2,7 @@ This page is a guide to get you up and running, developing against the ChordataW
 
 ## Installing ChordataWeb
 
-ChordataWeb is installed as any other Python library using PIP.
+--ChordataWeb is installed as any other Python library using PIP.--
 
 ```
 $ pip install chordataweb
