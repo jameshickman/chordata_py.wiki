@@ -1,6 +1,8 @@
 # What is ChordataWeb?
 ChordataWeb is a framework for modular web applications written in Python. ChordataWeb is less of a web framework in the sense that Django, Flask, and FastAPI are. ChordataWeb is an application foundation layer where a multi-tenancy architecture is mandatory. Business logic is in discrete units called “Apps”. Pub-sub communication between Apps allows them to combine into more complex and dynamic systems. All accessible HTTP end-points are secured by role-based access control per HTTP verb.
 
+ChordataWeb is more opinionated than most true web frameworks in several ways. A specific base Database class is provided that any database implementation must be derived from. A default implementation for Postgres with SQLAlchemy is provided. A specific role-based access control mechanism is baked into the core of the route resolution system. However, loading the user's roles into the session is the responsibility of a log-in handling App.
+
 If you are new, start with [the quick start guide](Quick-Start-Guide).
 
 ## Features
