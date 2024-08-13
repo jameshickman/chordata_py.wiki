@@ -6,10 +6,15 @@ The following are required for the core application server:
 
 ### Database:
 
-* CHORDATA_DB_USER
-* CHORDATA_DB_PASSWORD
-* CHORDATA_DB_HOST
-* CHORDATA_DB_PORT
+* `CHORDATA_DB_USER`
+* `CHORDATA_DB_PASSWORD`
+* `CHORDATA_DB_HOST`
+* `CHORDATA_DB_PORT`
 
 ### Writable location for writing session data:
+
 * CHORDATA_SESSION_PATH
+
+### Optional global JSON configuration file:
+
+Support is provided to load any additional global configuration values by specifying the file in the environment variable `CHORDATA_CONFIG_FILE`
