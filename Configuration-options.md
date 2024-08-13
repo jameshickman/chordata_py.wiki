@@ -11,7 +11,7 @@ The following are required for the core application server:
 * `CHORDATA_DB_HOST`
 * `CHORDATA_DB_PORT`
 
-### Writable location for writing session data:
+### Writable location for writing session data files:
 
 * `CHORDATA_SESSION_PATH`
 
