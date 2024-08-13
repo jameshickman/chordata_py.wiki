@@ -6,14 +6,15 @@ The following are required for the core application server:
 
 ### Database:
 
-* `CHORDATA_DB_USER`
-* `CHORDATA_DB_PASSWORD`
-* `CHORDATA_DB_HOST`
-* `CHORDATA_DB_PORT`
+* `CHORDATA_DB_USER` - Database username.
+* `CHORDATA_DB_PASSWORD` - Database password.
+* `CHORDATA_DB_HOST` - Database hostname.
+* `CHORDATA_DB_PORT` - Port.
 
 ### Writable location for writing session data files:
 
-* `CHORDATA_SESSION_PATH`
+* `CHORDATA_SESSION_PATH` - Must be a writable directory.
+* `CHORDATA_SESSION_TIMEOUT` - Session timeout in seconds.
 
 ### Optional global JSON configuration file:
 
