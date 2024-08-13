@@ -1,4 +1,4 @@
-The ChordataWeb server is configured via optional JSON configuration files and OS environment variables. Vales in JSON configurations are either a constant value or the name of an OS environment variable. Any value starting with $ will be loaded from the named environment variable.
+The ChordataWeb server is configured via optional JSON configuration files and OS environment variables. Values in JSON configurations are either constants or the name of an OS environment variable. Any value starting with $ will be loaded from the named environment variable.
 
 # Required Environment Variables for server core:
 
