@@ -43,17 +43,17 @@ Configuration values must be defined in OS environment variables before the serv
 
 ### Required configuration values:
 
-CHOR_session_path = /writable/directory
+CHORDATA_SESSION_PATH = /writable/directory
 
-CHOR_session_timeout = session timeout in seconds
+CHORDATA_SESSION_TIMEOUT = session timeout in seconds
 
-CHOR_database_host = postgres_hostname
+CHORDATA_DB_HOST = postgres_hostname
 
-CHOR_database_port = 4532 (or custom Postgres port)
+CHORDATA_DB_PORT = 4532 (or custom Postgres port)
 
-CHOR_database_user = DB user name
+CHORDATA_DB_USER = DB user name
 
-CHOR_database_password = DB password
+CHORDATA_DB_PASSWORD = DB password
 
 A database named the same as the tenant must exist, and the database user needs permission to create schemas, tables, and indexes.
 
