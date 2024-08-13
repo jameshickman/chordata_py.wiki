@@ -13,7 +13,7 @@ The following are required for the core application server:
 
 ### Writable location for writing session data:
 
-* CHORDATA_SESSION_PATH
+* `CHORDATA_SESSION_PATH`
 
 ### Optional global JSON configuration file:
 
