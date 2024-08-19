@@ -1,4 +1,8 @@
-# Automatic App schema and tables creation
+# Automatic database creation
+
+If a configuration file is being used, setting the value of `auto_database_creation` to 1 will enable the automatic creation of a corresponding database upon the first access through a newly defined subdomain. At this point, it only works with subdomain-based multi-tenancy. To prevent the possibility of a DOS attack by requesting the creation of unlimited empty databases, a DNS lookup is performed on the requested hostname to confirm that it is a real Internet-accessible domain name.
+
+# Automatic App schema and table creation
 
 Any ChordataWeb App that uses the database (virtually all of them) should have an automatic database setup script. The setup procedure will be in `db_setup.py` in the App's root directory. The setup script must contain two functions.
 
