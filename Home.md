@@ -8,7 +8,8 @@ If you are new, start with [the quick start guide](Quick-Start-Guide).
 ## Features
 * Multi-tenancy from the ground up.
 * Modular units of functionality.
-* All configuration is set in environment variables, never in configuration files.
+* Core configuration is in OS environment variables.
+* Optional configuration directives in a JSON config file; config values can load OS environment variables.
 * Flexible route definition.
 * Comprehensive role-based access control for each route by HTTP verb.
 * Automatic generation of the database schema and tables when an App is installed.
