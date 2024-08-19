@@ -12,7 +12,7 @@ If you are new, start with [the quick start guide](Quick-Start-Guide).
 * Optional configuration directives in a JSON config file; config values can load OS environment variables.
 * Flexible route definition.
 * Comprehensive role-based access control for each route by HTTP verb.
-* Optional support is needed to create a new tenant database upon the first access through a new subdomain.
+* Optional support to create a new tenant database upon the first access through a new subdomain.
 * Automatic generation of the database schema and tables when an App is installed.
 * Support for Jinja, Velocity, and abstract element trees to return HTML and other formats.
 * Fast serving of static files.
